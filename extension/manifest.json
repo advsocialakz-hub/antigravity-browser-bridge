@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Antigravity Browser Bridge",
+  "version": "1.0.0",
+  "description": "Позволяет агенту Antigravity видеть и управлять реальным браузером Chrome с вашими сессиями.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "activeTab",
+    "debugger",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:9333/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Antigravity Browser Bridge"
+  }
+}

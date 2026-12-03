@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 310px;
+      margin: 0;
+      padding: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0d0d0f;
+      color: #f3f4f6;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #e5c486;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .ok { background: #14532d; color: #86efac; }
+    .err { background: #7f1d1d; color: #fca5a5; }
+    .off { background: #374151; color: #d1d5db; }
+    .btn {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #2c2c34;
+      border-radius: 8px;
+      background: #1a1a20;
+      color: #f3f4f6;
+      font-size: 13px;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .btn:hover { background: #24242d; }
+    .logs-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #9ca3af;
+      margin-bottom: 6px;
+    }
+    .logs {
+      max-height: 180px;
+      overflow-y: auto;
+      font-size: 12px;
+      background: #141418;
+      border: 1px solid #24242c;
+      border-radius: 8px;
+      padding: 8px;
+    }
+    .log-item {
+      padding: 4px 0;
+      border-bottom: 1px solid #1f1f26;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .log-item:last-child { border-bottom: none; }
+    .log-ok { color: #86efac; }
+    .log-fail { color: #fca5a5; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Antigravity Bridge</div>
+    <div id="statusBadge" class="badge off">Проверка...</div>
+  </div>
+  <button id="toggleBtn" class="btn">Загрузка...</button>
+  <div class="logs-title">Последние действия</div>
+  <div id="logs" class="logs">Нет действий</div>
+  <script src="popup.js"></script>
+</body>
+</html>
