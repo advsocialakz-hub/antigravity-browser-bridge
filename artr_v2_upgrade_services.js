@@ -21,24 +21,24 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const CARDS = [
   {
     url: 'https://vk.ru/market/product/avito-pod-klyuch-hd-oblozhki-43-i-seo-text-210651170-13221965',
-    img: 'service_v2_1_avito.png',
+    img: 'service_v3_1_avito.png',
     name: 'Авито под ключ',
   },
   {
     url: 'https://vk.ru/market/product/upakovka-soobschestva-vkontakte-pod-klyuch-210651170-13221967',
-    img: 'service_v2_2_channels.png',
+    img: 'service_v3_2_channels.png',
     name: 'Упаковка каналов и групп (ВК, TG, MAX и др.)',
     newTitle: 'Упаковка каналов и групп: ВК, Telegram, MAX и др.',
     newDesc: 'Полное оформление, дизайн и запуск канала или сообщества на любой площадке (ВКонтакте, Telegram, MAX, Дзен и др.): шапки под ПК и мобильный экран, фирменный аватар, меню, карточки услуг, бот-приветствие, закреп и контент-старт. Сделаем так, чтобы канал выглядел дорого и сразу продавал.',
   },
   {
     url: 'https://vk.ru/market/product/kartochki-tovarov-infografika-i-bannery-2x-hd-210651170-13221971',
-    img: 'service_v2_3_design.png',
+    img: 'service_v3_3_design.png',
     name: 'Дизайн карточек и инфографика',
   },
   {
     url: 'https://vk.ru/market/product/nastroyka-avtootvetchika-i-ii-pomoschnika-dlya-chatov-210651170-13221973',
-    img: 'service_v2_4_bot.png',
+    img: 'service_v3_4_bot.png',
     name: 'ИИ-боты для чатов',
   },
 ];
